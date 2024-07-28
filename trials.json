@@ -3,5 +3,6 @@
   "left_right": 1.0,
   "up_down": 2.0,
   "transpose": 4.0,
-  "rotate90": 5.0
+  "rotate90": 5.0,
+  "rotate180": 7.0
 }
