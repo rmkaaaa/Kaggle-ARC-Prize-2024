@@ -8,5 +8,6 @@
   "rotate270": 7.0,
   "secondary": 7.0,
   "trim": 8.0,
-  "compress": 10.0
+  "compress": 10.0,
+  "tile_2_2": 10.0
 }
