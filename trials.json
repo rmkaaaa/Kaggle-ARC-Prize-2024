@@ -27,5 +27,6 @@
   "scale_4_1": 13.0,
   "tile_1_4": 13.0,
   "scale_1_4": 13.0,
-  "smallest_4_box": 13.0
+  "smallest_4_box": 13.0,
+  "smallest_4_isolated": 13.0
 }
