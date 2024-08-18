@@ -31,5 +31,6 @@
   "smallest_4_isolated": 13.0,
   "smallest_8_box": 13.0,
   "smallest_8_isolated": 13.0,
-  "largest_4_box": 15.0
+  "largest_4_box": 15.0,
+  "largest_4_isolated": 15.0
 }
