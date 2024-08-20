@@ -34,5 +34,6 @@
   "largest_4_box": 15.0,
   "largest_4_isolated": 15.0,
   "largest_8_box": 15.0,
-  "largest_8_isolated": 15.0
+  "largest_8_isolated": 15.0,
+  "rare_all_pixel": 15.0
 }
