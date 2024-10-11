@@ -139,5 +139,6 @@
   "blank_axis1_color9": 29.0,
   "trim_then_left_right": 30.0,
   "trim_then_up_down": 30.0,
-  "trim_then_transpose": 30.0
+  "trim_then_transpose": 30.0,
+  "trim_then_rotate90": 30.0
 }
