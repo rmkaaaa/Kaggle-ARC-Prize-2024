@@ -142,5 +142,6 @@
   "trim_then_transpose": 30.0,
   "trim_then_rotate90": 30.0,
   "trim_then_rotate180": 30.0,
-  "trim_then_rotate270": 30.0
+  "trim_then_rotate270": 30.0,
+  "trim_then_secondary": 30.0
 }
