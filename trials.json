@@ -149,5 +149,6 @@
   "compress_then_transpose": 30.0,
   "compress_then_rotate90": 30.0,
   "compress_then_rotate180": 30.0,
-  "compress_then_rotate270": 30.0
+  "compress_then_rotate270": 30.0,
+  "compress_then_secondary": 30.0
 }
