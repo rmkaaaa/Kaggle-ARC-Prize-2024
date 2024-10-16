@@ -151,5 +151,6 @@
   "compress_then_rotate180": 30.0,
   "compress_then_rotate270": 30.0,
   "compress_then_secondary": 30.0,
-  "largest_4_box_then_left_right": 30.0
+  "largest_4_box_then_left_right": 30.0,
+  "largest_4_box_then_up_down": 30.0
 }
