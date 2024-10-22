@@ -165,5 +165,6 @@
   "smallest_4_box_then_rotate180": 30.0,
   "smallest_4_box_then_rotate270": 30.0,
   "smallest_4_box_then_secondary": 30.0,
-  "major_ink_box_then_left_right": 30.0
+  "major_ink_box_then_left_right": 30.0,
+  "major_ink_box_then_up_down": 30.0
 }
