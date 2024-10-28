@@ -178,5 +178,6 @@
   "rare_ink_box_then_rotate90": 30.0,
   "rare_ink_box_then_rotate180": 30.0,
   "rare_ink_box_then_rotate270": 30.0,
-  "rare_ink_box_then_secondary": 30.0
+  "rare_ink_box_then_secondary": 30.0,
+  "largest_8_isolated_then_left_right": 30.0
 }
