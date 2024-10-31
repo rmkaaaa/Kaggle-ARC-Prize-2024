@@ -187,5 +187,6 @@
   "largest_8_isolated_then_rotate270": 30.0,
   "largest_8_isolated_then_secondary": 30.0,
   "smallest_8_isolated_then_left_right": 30.0,
-  "smallest_8_isolated_then_up_down": 30.0
+  "smallest_8_isolated_then_up_down": 30.0,
+  "palette": 34.0
 }
